@@ -42,7 +42,7 @@ I do strongly urge you to purchase a domain through [Namecheap](https://www.name
 In order for you to be able to use Traefik with Cloudflare, you will need to provide your login email and Cloudflare Global API key. This is so that Traefik can configure the SSL certificate automatically with your subdomain.
 
 ## ${EMAIL}
-In order for Traefik to automatically register a SSL certificate (enabling HTTPS), you need to provide an active email. Don't worry, they won't spam you. I only get emails from them if one of my certificates is about to expire but Traefik takes care of that automatically. You can get a free email through (Gmail)[https://mail.google.com].
+In order for Traefik to automatically register a SSL certificate (enabling HTTPS), you need to provide an active email. Don't worry, they won't spam you. I only get emails from them if one of my certificates is about to expire but Traefik takes care of that automatically. You can get a free email through [Gmail](https://mail.google.com).
 
 `EMAIL="yourEmail@gmail.com"`
 
