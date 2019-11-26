@@ -16,9 +16,11 @@ I like to keep all the data of my containers in one place which is in my home fo
 
 
 ## Environment so far
-```PUID="1000"
+```
+PUID="1000"
 PGID="999"
-TZ="America/New_York"```
+TZ="America/New_York"
+```
 
 
 ***
@@ -52,18 +54,21 @@ To generate a hashed HTTP login, you can use [this  generator](http://www.htacce
 ## Traefik Environment
 This is what my environment is for Traefik:
 
-```DOMAIN="yourDomain.com"
+```
+DOMAIN="yourDomain.com"
 EMAIL="your@email.here"
 HTTP_UN="user"
 HTTP_PW="$apr1$LacARpnj$6e7ShyCy4FzyNebKNme6h."
 CLOUDFLARE_EMAIL="your.cloudflare.login@email.here"
-CLOUDFLARE_API_KEY="ikuyuiyk4384yhfaiuf8075gf97865dfg9s8"```
+CLOUDFLARE_API_KEY="ikuyuiyk4384yhfaiuf8075gf97865dfg9s8"
+```
 
 (Obviously, I would not be putting my real passwords or API key in here so please don't try.)
 
 ## Complete Environment if using Traefik
 
-```PUID="1000"
+```
+PUID="1000"
 PGID="999"
 TZ="America/New_York"
 DOMAIN="yourDomain.com"
@@ -71,7 +76,8 @@ EMAIL="your@email.here"
 HTTP_UN="user"
 HTTP_PW="$apr1$LacARpnj$6e7ShyCy4FzyNebKNme6h."
 CLOUDFLARE_EMAIL="your.cloudflare.login@email.here"
-CLOUDFLARE_API_KEY="ikuyuiyk4384yhfaiuf8075gf97865dfg9s8"```
+CLOUDFLARE_API_KEY="ikuyuiyk4384yhfaiuf8075gf97865dfg9s8"
+```
 
 ***
 # Final step
